@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Content Posting API cowokibung</title>
+<style>
+  :root { --navy:#0a1030; --plum:#652b6e; --cream:#fff0d6; --amber:#e8b838; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--navy); color: var(--cream);
+    font: 16px/1.7 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 780px; margin: 0 auto; padding: 48px 24px 72px;
+    background: linear-gradient(180deg, rgba(101,43,110,.35), rgba(10,16,48,0));
+  }
+  header { border-bottom: 2px solid rgba(232,184,56,.35); padding-bottom: 20px; margin-bottom: 32px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; color: var(--amber); }
+  .meta { font-size: 14px; opacity: .72; }
+  h2 { font-size: 19px; margin: 34px 0 8px; color: var(--amber); }
+  p, li { color: rgba(255,240,214,.92); }
+  ul { padding-left: 22px; }
+  a { color: var(--amber); }
+  .card {
+    background: rgba(255,240,214,.06); border: 1px solid rgba(255,240,214,.14);
+    border-radius: 14px; padding: 18px 20px; margin: 28px 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,240,214,.16); vertical-align: top; }
+  th { color: var(--amber); font-weight: 600; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid rgba(255,240,214,.16); font-size: 14px; opacity: .7; }
+  @media print { body { background:#fff; color:#111; } main { background:none; } h1,h2,a,th { color:#111; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Content Posting API cowokibung &middot; Last updated: 10 December 2026</div>
+  </header>
+
+  <p>
+    This policy explains what the personal tool &ldquo;Content Posting API cowokibung&rdquo; (the &ldquo;app&rdquo;)
+    accesses, why, and how that data is handled. The app posts videos to its owner&rsquo;s TikTok account
+    through TikTok&rsquo;s official Content Posting API.
+  </p>
+
+  <h2>1. Data we access</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Basic TikTok profile (<code>open_id</code>, username, display name)</td><td>Identify the authorized account and show who is connected</td></tr>
+    <tr><td>OAuth access and refresh tokens</td><td>Call the TikTok API on the owner&rsquo;s behalf</td></tr>
+    <tr><td>Video file and caption chosen by the owner</td><td>Upload and publish the requested post</td></tr>
+  </table>
+  <p>The app does not read messages, followers, direct messages, analytics or advertising data.</p>
+
+  <h2>2. How data is used</h2>
+  <p>
+    Only to authenticate with TikTok and to publish the video and caption the owner selects.
+    There is no profiling, no advertising, no recommendation system and no automated decision making.
+  </p>
+
+  <h2>3. Where data is stored</h2>
+  <ul>
+    <li>Tokens are stored in a local configuration file on the owner&rsquo;s computer.</li>
+    <li>Video files and captions stay on that computer until the owner deletes them.</li>
+    <li>Data is transmitted only to TikTok&rsquo;s official API endpoints over HTTPS.</li>
+    <li>No cloud database, no third-party analytics and no advertising SDKs are used.</li>
+  </ul>
+
+  <h2>4. Sharing</h2>
+  <p>
+    Data is not sold, rented or shared with third parties. The only external recipient is TikTok itself,
+    as required to publish the requested content.
+  </p>
+
+  <h2>5. Retention</h2>
+  <ul>
+    <li>Access tokens are kept until they expire or are replaced by a refresh.</li>
+    <li>Refresh tokens are kept until access is revoked or the local configuration is deleted.</li>
+    <li>Video files are kept on the local machine at the owner&rsquo;s discretion and are not retained by the app elsewhere.</li>
+  </ul>
+
+  <h2>6. Your rights</h2>
+  <p>You can at any time:</p>
+  <ul>
+    <li>revoke the app&rsquo;s access in TikTok: <em>Settings &rarr; Security &amp; permissions &rarr; Manage app permissions</em>;</li>
+    <li>delete the local token file used by the app;</li>
+    <li>request deletion of any stored data by contacting the address below.</li>
+  </ul>
+
+  <h2>7. Security</h2>
+  <p>
+    Credentials are stored locally and are never embedded in videos or published content. All API calls use
+    HTTPS. No method of storage or transmission is completely secure, so the owner is responsible for
+    protecting access to their own computer and developer credentials.
+  </p>
+
+  <h2>8. Children</h2>
+  <p>The app is not directed to children under 13 and does not knowingly collect their data.</p>
+
+  <h2>9. Changes</h2>
+  <p>
+    This policy may be updated when the app changes. The current version is always published at this URL,
+    with the date at the top.
+  </p>
+
+  <h2>10. Contact</h2>
+  <div class="card">
+    <p>Privacy questions or deletion requests: <a href="mailto:ariefpambudi6174@gmail.com">ariefpambudi6174@gmail.com</a></p>
+  </div>
+
+  <footer>
+    Content Posting API cowokibung &middot; <a href="../terms/">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>
